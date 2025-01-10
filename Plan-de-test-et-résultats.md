@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1L7yMAJdpoAhHv4mAcVsigLniU7Qir6ftpjW4Zaaf0k8/edit?usp=sharing 
+[Lien vers notre fichier partagé contenant notre cahier de recettes](https://docs.google.com/document/d/1L7yMAJdpoAhHv4mAcVsigLniU7Qir6ftpjW4Zaaf0k8/edit?tab=t.e7ph3m82elfk)
